@@ -56,14 +56,14 @@ Questions: write to the developer email shown on MotoTrace's Google Play page.
 
 # MotoTrace — Política de Privacidade (resumo em português)
 
-O MotoTrace grava suas corridas de moto no seu celular. **Suas corridas não saem do celular a menos que você mesmo compartilhe.** Não há contas nem servidores nossos. A versão grátis mostra anúncios do Google AdMob; o MotoTrace Plus, uma compra única, tira os anúncios.
+O MotoTrace grava seus passeios de moto no seu celular. **Seus passeios não saem do celular a menos que você mesmo compartilhe.** Não há contas nem servidores nossos. A versão grátis mostra anúncios do Google AdMob; o MotoTrace Plus, uma compra única, tira os anúncios.
 
-- **Localização precisa, inclusive em segundo plano:** usada só durante a gravação de uma corrida (e para a gravação automática começar quando o Bluetooth da moto conecta). Fica salva só na pasta do app no seu celular. Nunca vai para nós nem para a rede de anúncios.
+- **Localização precisa, inclusive em segundo plano:** usada só durante a gravação de um passeio (e para a gravação automática começar quando o Bluetooth da moto conecta). Fica salva só na pasta do app no seu celular. Nunca vai para nós nem para a rede de anúncios.
 - **Sensores de movimento:** para estimar a inclinação. Ficam no celular.
 - **Bluetooth:** para você escolher o aparelho que inicia/para a gravação automática. O nome e o endereço dele ficam nas configurações do app, no celular.
-- **Anúncios (versão grátis):** um banner do Google AdMob. Para escolher e medir os anúncios, o AdMob coleta o ID de publicidade, o IP (e dele uma localização aproximada, nível cidade), dados do aparelho e interações com os anúncios, e envia ao Google, conforme a [política de privacidade do Google](https://policies.google.com/privacy?hl=pt-BR). O app nunca passa ao AdMob suas corridas, seu GPS ou seus aparelhos Bluetooth. Você pode redefinir ou apagar o ID de publicidade em Configurações › Privacidade › Anúncios. Com o **Plus**, o AdMob nem é iniciado.
+- **Anúncios (versão grátis):** um banner do Google AdMob. Para escolher e medir os anúncios, o AdMob coleta o ID de publicidade, o IP (e dele uma localização aproximada, nível cidade), dados do aparelho e interações com os anúncios, e envia ao Google, conforme a [política de privacidade do Google](https://policies.google.com/privacy?hl=pt-BR). O app nunca passa ao AdMob seus passeios, seu GPS ou seus aparelhos Bluetooth. Você pode redefinir ou apagar o ID de publicidade em Configurações › Privacidade › Anúncios. Com o **Plus**, o AdMob nem é iniciado.
 - **Compras:** o Plus é comprado pelo Google Play, que cuida de todo o pagamento. O app só recebe a confirmação de que você tem o Plus.
-- **Mapa:** baixado do [OpenFreeMap](https://openfreemap.org), que vê seu IP e a região pedida, como qualquer site. Nenhum dado de corrida é enviado.
+- **Mapa:** baixado do [OpenFreeMap](https://openfreemap.org), que vê seu IP e a região pedida, como qualquer site. Nenhum dado de passeio é enviado.
 - **Compartilhar:** imagem, GPX ou CSV vão só para o app que você escolher.
-- **Apagar:** apague as corridas no app; desinstalar apaga tudo.
+- **Apagar:** apague os passeios no app; desinstalar apaga tudo.
 - **Contato:** o e-mail do desenvolvedor na página do MotoTrace no Google Play.
